@@ -1,10 +1,10 @@
 {
-  "name": "TeamB Calendar",
+  "name": "Schimburi",
   "short_name": "TeamB",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#1976d2",
+  "background_color": "#eef1f5",
+  "theme_color": "#eef1f5",
   "icons": [
     {
       "src": "icon-192.png",
